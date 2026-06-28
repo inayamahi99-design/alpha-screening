@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Production House Interview</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  color:#7fffe5;
+  font-family:'Rajdhani',sans-serif;
+  background:
+    linear-gradient(rgba(0,255,170,.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,170,.08) 1px, transparent 1px),
+    radial-gradient(circle at 50% -10%, rgba(0,255,180,.22), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(0,100,60,.22), transparent 35%),
+    #020806;
+  background-size:72px 72px,72px 72px,100% 100%,100% 100%,100% 100%;
+}
+.logo-title{
+  font-family:'Orbitron',sans-serif;
+  letter-spacing:8px;
+  background:linear-gradient(180deg,#ffe9a8,#c58a23 45%,#7b4a0b);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 0 28px rgba(255,197,77,.45);
+}
+.neon-title{
+  font-family:'Orbitron',sans-serif;
+  color:#6fffe8;
+  text-shadow:0 0 18px rgba(46,255,215,.75),0 0 38px rgba(46,255,215,.35);
+  letter-spacing:3px;
+}
+.panel{
+  background:rgba(0,10,8,.86);
+  border:1px solid rgba(30,255,180,.42);
+  box-shadow:0 0 0 1px rgba(0,255,170,.08), 0 0 38px rgba(0,255,170,.13), inset 0 0 30px rgba(0,255,170,.03);
+}
+.panel-soft{
+  background:rgba(0,35,24,.58);
+  border:1px solid rgba(30,255,180,.38);
+}
+.label{
+  font-family:'Orbitron',sans-serif;
+  color:#28eaff;
+  letter-spacing:2px;
+  font-size:14px;
+  font-weight:800;
+  text-transform:uppercase;
+  display:block;
+  margin-bottom:8px;
+}
+input,textarea,select{
+  width:100%;
+  background:rgba(0,8,8,.72);
+  color:#e8fff9;
+  border:1px solid rgba(31,211,211,.55);
+  padding:18px;
+  font-size:22px;
+  outline:none;
+  font-family:'Rajdhani',sans-serif;
+}
+textarea{min-height:170px;resize:vertical}
+input:focus,textarea:focus,select:focus{
+  border-color:#5fffe8;
+  box-shadow:0 0 0 3px rgba(95,255,232,.11),0 0 22px rgba(95,255,232,.18);
+}
+button{
+  font-family:'Orbitron',sans-serif;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-weight:800;
+  transition:.2s;
+}
+.btn-neon{
+  background:rgba(0,60,42,.55);
+  color:#5fffe8;
+  border:1px solid rgba(95,255,232,.7);
+  box-shadow:inset 0 0 20px rgba(95,255,232,.08),0 0 24px rgba(95,255,232,.16);
+}
+.btn-neon:hover{background:rgba(0,95,67,.7);transform:translateY(-1px)}
+.btn-gold{
+  color:#ffd778;
+  border:1px solid rgba(255,215,120,.7);
+  background:rgba(80,50,0,.35);
+  box-shadow:0 0 24px rgba(255,188,57,.16);
+}
+.btn-gold:hover{background:rgba(120,75,0,.45);transform:translateY(-1px)}
+.step{
+  border:1px solid rgba(30,255,180,.38);
+  background:rgba(0,18,13,.78);
+  color:#9eeede;
+  font-family:'Orbitron',sans-serif;
+  letter-spacing:1px;
+}
+.step.active{background:rgba(0,85,60,.55);color:#32ffb0}
+.step.done{background:rgba(13,148,90,.55);color:#eafff8}
+video,#capturedPreview{
+  width:100%;
+  min-height:280px;
+  background:#000;
+  border:1px solid rgba(95,255,232,.5);
+  object-fit:cover;
+}
+.hidden{display:none}
+hr{border:0;border-top:1px solid rgba(30,255,180,.35)}
+.scan{position:relative;overflow:hidden}
+.scan:after{
+  content:"";
+  position:absolute;
+  left:0;right:0;top:-20%;
+  height:15%;
+  background:linear-gradient(transparent,rgba(95,255,232,.12),transparent);
+  animation:scan 4s linear infinite;
+  pointer-events:none;
+}
+@keyframes scan{to{top:110%}}
+@media(max-width:700px){
+  .logo-title{font-size:42px;letter-spacing:4px}
+  .neon-title{font-size:26px}
+  input,textarea,select{font-size:18px}
+}
+</style>
+</head>
+
+<body>
+<main class="max-w-6xl mx-auto px-4 py-6">
+
+<header class="panel scan text-center p-8 md:p-10 mb-8">
+  <div class="logo-title text-4xl md:text-6xl font-black mb-3">ALPHA</div>
+  <div class="text-[#f3bd55] tracking-[12px] font-bold text-sm md:text-lg mb-8" style="font-family:Orbitron">PRODUCTION HOUSE</div>
+  <h1 class="neon-title text-3xl md:text-5xl font-black">ALPHA PRODUCTION HOUSE</h1>
+  <p class="text-blue-300 tracking-[5px] mt-4 text-sm md:text-xl" style="font-family:Orbitron">CANDIDATE INTERVIEW SCREENING</p>
+</header>
+
+<section id="login" class="panel p-6 md:p-10">
+  <div class="panel-soft text-center p-5 mb-8">
+    <h2 class="neon-title text-2xl md:text-3xl">LINE 1 BASIC INTAKE</h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <div>
+      <label class="label">Candidate Name *</label>
+      <input id="name" placeholder="Enter full name">
+    </div>
+    <div>
+      <label class="label">Email Address *</label>
+      <input id="email" type="email" placeholder="candidate@email.com">
+    </div>
+    <div>
+      <label class="label">Contact Number</label>
+      <input id="phone" placeholder="+92...">
+    </div>
+    <div>
+      <label class="label">Position Applied</label>
+      <select id="position">
+        <option>Call Center Agent</option>
+        <option>Customer Support Representative</option>
+        <option>Sales Executive</option>
+        <option>Chat Support Agent</option>
+        <option>Team Lead</option>
+      </select>
+    </div>
+  </div>
+
+  <button onclick="startForm()" class="btn-neon w-full py-5 mt-8 text-lg">Start Secure Interview</button>
+</section>
+
+<section id="app" class="hidden">
+  <div class="grid grid-cols-4 gap-3 my-8">
+    <div id="s1" class="step active text-center py-4 font-black">1 Resume</div>
+    <div id="s2" class="step text-center py-4 font-black">2 Camera</div>
+    <div id="s3" class="step text-center py-4 font-black">3 Questions</div>
+    <div id="s4" class="step text-center py-4 font-black">4 Submit</div>
+  </div>
+
+  <section id="step1" class="panel p-6 md:p-10">
+    <h2 class="neon-title text-3xl mb-5">LINE 2 RESUME UPLOAD</h2>
+    <hr class="mb-6">
+    <label class="label">Upload Resume</label>
+    <input id="resume" type="file" accept=".pdf,.doc,.docx">
+    <button onclick="goStep(2)" class="btn-neon px-8 py-4 mt-8">Continue</button>
+  </section>
+
+  <section id="step2" class="hidden panel p-6 md:p-10">
+    <h2 class="neon-title text-3xl mb-5">LINE 3 CAMERA VERIFY</h2>
+    <hr class="mb-6">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div>
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="canvas" class="hidden"></canvas>
+      </div>
+      <div class="panel-soft p-6">
+        <h3 class="neon-title text-xl mb-4">Verification Status</h3>
+        <p id="cameraStatus" class="text-yellow-300 text-2xl font-black">NOT VERIFIED</p>
+        <button onclick="startCamera()" class="btn-gold w-full py-4 mt-8">Start Camera</button>
+        <button onclick="capturePhoto()" class="btn-neon w-full py-4 mt-4">Capture Verify</button>
+      </div>
+    </div>
+    <button onclick="goStep(1)" class="btn-gold px-8 py-4 mt-8">Back</button>
+    <button onclick="goStep(3)" class="btn-neon px-8 py-4 mt-8">Continue</button>
+  </section>
+
+  <section id="step3" class="hidden panel p-6 md:p-10">
+    <div class="flex justify-between items-center gap-4 flex-wrap">
+      <h2 class="neon-title text-3xl">LINE 4 INTERVIEW QUESTIONS</h2>
+      <span id="count" class="text-yellow-300 text-2xl font-black">1/20</span>
+    </div>
+    <div class="w-full h-3 bg-black border border-cyan-900 my-6">
+      <div id="bar" class="h-full bg-cyan-300" style="width:5%"></div>
+    </div>
+    <div class="panel-soft p-6 mb-6">
+      <p class="label">Question</p>
+      <p id="question" class="text-2xl md:text-3xl text-white font-black mt-2"></p>
+    </div>
+    <label class="label">Candidate Answer</label>
+    <textarea id="answer" placeholder="Write your answer here..."></textarea>
+    <p id="voiceStatus" class="text-cyan-300 font-black mt-3"></p>
+    <div class="flex flex-wrap gap-3 mt-6">
+      <button onclick="prevQ()" class="btn-gold px-7 py-4">Previous</button>
+      <button onclick="voice()" class="btn-gold px-7 py-4">Voice</button>
+      <button onclick="nextQ()" id="nextBtn" class="btn-neon px-7 py-4">Next</button>
+    </div>
+  </section>
+
+  <section id="step4" class="hidden panel scan text-center p-8 md:p-12">
+    <div class="text-6xl mb-4">✅</div>
+    <h2 class="neon-title text-4xl mb-4">SUBMITTED TO HR</h2>
+    <p class="text-xl text-cyan-100 max-w-3xl mx-auto">
+      Thank you. Your interview has been submitted successfully. Our HR team will review your application and contact you if you are shortlisted.
+    </p>
+    <button onclick="location.reload()" class="btn-neon px-8 py-5 mt-8">Submit Another Candidate</button>
+  </section>
+</section>
+</main>
+
+<script>
+const SHEET_URL='https://script.google.com/macros/s/AKfycbwZwYwL_w-pPXAXX8U5N9fa-t5r072yQN3P1UFi3F6NNPFUtuXtqUmKStlYQZwB7gENsg/exec';
+
+const questions=[
+"Tell us about yourself.",
+"Why do you want this job?",
+"Do you have call center experience?",
+"Can you speak English confidently?",
+"Are you comfortable talking to customers?",
+"How will you handle an angry customer?",
+"Can you work under pressure?",
+"Are you comfortable with targets?",
+"Can you work in night shift?",
+"Are you comfortable using a computer?",
+"What is your typing speed?",
+"Can you follow company rules?",
+"Can you work with a team?",
+"How will you handle a customer complaint?",
+"What will you do if you do not know the answer?",
+"Are you punctual?",
+"Why should we hire you?",
+"What are your strengths?",
+"What are your weaknesses?",
+"Are you ready to join immediately?"
+];
+
+let current=0;
+let answers=Array(20).fill("");
+let cameraVerified="No";
+let stream=null;
+
+function startForm(){
+  if(!name.value.trim() || !email.value.trim()){
+    alert("Please enter candidate name and email.");
+    return;
+  }
+  login.classList.add("hidden");
+  app.classList.remove("hidden");
+  showQ();
+}
+
+function goStep(n){
+  for(let i=1;i<=4;i++){
+    document.getElementById("step"+i).classList.add("hidden");
+    document.getElementById("s"+i).className="step text-center py-4 font-black";
+    if(i<n) document.getElementById("s"+i).className+=" done";
+    if(i===n) document.getElementById("s"+i).className+=" active";
+  }
+  document.getElementById("step"+n).classList.remove("hidden");
+  if(n===3) showQ();
+}
+
+async function startCamera(){
+  try{
+    stopCam();
+    let old=document.getElementById("capturedPreview");
+    if(old) old.remove();
+    video.style.display="block";
+    video.srcObject=null;
+    stream=await navigator.mediaDevices.getUserMedia({video:true,audio:false});
+    video.srcObject=stream;
+    cameraStatus.innerText="CAMERA STARTED";
+    cameraStatus.className="text-cyan-300 text-2xl font-black";
+  }catch(e){
+    cameraStatus.innerText="CAMERA DENIED";
+    cameraStatus.className="text-red-400 text-2xl font-black";
+  }
+}
+
+function stopCam(){
+  if(stream){
+    stream.getTracks().forEach(t=>t.stop());
+    stream=null;
+  }
+}
+
+function capturePhoto(){
+  if(!stream){
+    alert("Start camera first.");
+    return;
+  }
+  canvas.width=video.videoWidth||640;
+  canvas.height=video.videoHeight||480;
+  canvas.getContext("2d").drawImage(video,0,0,canvas.width,canvas.height);
+  let img=document.createElement("img");
+  img.id="capturedPreview";
+  img.src=canvas.toDataURL("image/jpeg");
+  stopCam();
+  video.srcObject=null;
+  video.style.display="none";
+  video.parentNode.insertBefore(img,video.nextSibling);
+  cameraVerified="Yes";
+  cameraStatus.innerText="VERIFIED";
+  cameraStatus.className="text-green-300 text-2xl font-black";
+}
+
+function showQ(){
+  question.innerText=questions[current];
+  count.innerText=(current+1)+"/20";
+  bar.style.width=((current+1)/20*100)+"%";
+  answer.value=answers[current]||"";
+  nextBtn.innerText=current===19 ? "Submit Interview" : "Next";
+}
+
+function nextQ(){
+  answers[current]=answer.value.trim();
+  if(current<19){
+    current++;
+    showQ();
+  }else{
+    submitSheet();
+  }
+}
+
+function prevQ(){
+  answers[current]=answer.value.trim();
+  if(current>0){
+    current--;
+    showQ();
+  }
+}
+
+function voice(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){
+    alert("Use Google Chrome for voice.");
+    return;
+  }
+  let r=new SR();
+  r.lang="en-US";
+  r.interimResults=true;
+  r.onstart=()=>voiceStatus.innerText="LISTENING...";
+  r.onresult=e=>{
+    let t="";
+    for(let i=e.resultIndex;i<e.results.length;i++) t+=e.results[i][0].transcript;
+    answer.value=t;
+  };
+  r.onend=()=>voiceStatus.innerText="VOICE CAPTURED";
+  r.onerror=e=>voiceStatus.innerText="VOICE ERROR: "+e.error;
+  r.start();
+}
+
+function submitSheet(){
+  answers[current]=answer.value.trim();
+
+  let resumeName=resume.files.length ? resume.files[0].name : "No resume uploaded";
+
+  let data={
+    name:name.value.trim(),
+    email:email.value.trim(),
+    phone:phone.value.trim(),
+    position:position.value,
+    resumeName:resumeName,
+    cameraVerified:cameraVerified
+  };
+
+  answers.forEach((a,i)=>data["a"+(i+1)]=a);
+
+  fetch(SHEET_URL,{
+    method:"POST",
+    mode:"no-cors",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify(data)
+  });
+
+  goStep(4);
+}
+</script>
+</body>
+</html>
